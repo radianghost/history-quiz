@@ -1,0 +1,41 @@
+[
+  {
+    "question": "In 1932, which country deployed soldiers in a campaign that became known as the 'Emu War'?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "Canada"
+    ],
+    "correct_answer": "Australia",
+    "context": "In Western Australia, farmers struggling with crop damage from large emu populations requested government assistance. Soldiers were sent with machine guns, but the fast, scattered birds proved hard to control.",
+    "source_label": "Australian War Memorial \u2013 The Great Emu War",
+    "source_url": "https://www.awm.gov.au/articles/blog/the-emu-war"
+  },
+  {
+    "question": "After fleeing Philadelphia in 1777, the Continental Congress met for just one day in which city, briefly making it the U.S. capital?",
+    "options": [
+      "Annapolis",
+      "Trenton",
+      "Lancaster",
+      "New York City"
+    ],
+    "correct_answer": "Lancaster",
+    "context": "On September 27, 1777, the Continental Congress met in Lancaster, Pennsylvania for one day after fleeing Philadelphia during the Revolutionary War, making it a short-lived seat of government.",
+    "source_label": "U.S. House of Representatives History \u2013 Temporary Capitals",
+    "source_url": "https://history.house.gov/Institution/Origins-Development/Temporary-Capitals/"
+  },
+  {
+    "question": "What sweet food was discovered in King Tutankhamun's tomb and still found to be edible thousands of years later?",
+    "options": [
+      "Dried figs",
+      "Honey",
+      "Date syrup",
+      "Molasses"
+    ],
+    "correct_answer": "Honey",
+    "context": "Archaeologists have found pots of honey in ancient Egyptian tombs. Honey's low moisture and acidic chemistry make it naturally resistant to spoilage under sealed conditions.",
+    "source_label": "Smithsonian Magazine \u2013 Why Honey Lasts",
+    "source_url": "https://www.smithsonianmag.com/smart-news/why-honey-never-goes-bad-12120386/"
+  }
+]
