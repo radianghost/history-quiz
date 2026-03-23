@@ -9,7 +9,7 @@
     ],
     "correct_answer": "Australia",
     "context": "In Western Australia, farmers struggling with crop damage from large emu populations requested government assistance. Soldiers were sent with machine guns, but the fast, scattered birds proved hard to control.",
-    "source_label": "Australian War Memorial \u2013 The Great Emu War",
+    "source_label": "Australian War Memorial – The Great Emu War",
     "source_url": "https://www.awm.gov.au/articles/blog/the-emu-war"
   },
   {
@@ -22,8 +22,8 @@
     ],
     "correct_answer": "Lancaster",
     "context": "On September 27, 1777, the Continental Congress met in Lancaster, Pennsylvania for one day after fleeing Philadelphia during the Revolutionary War, making it a short-lived seat of government.",
-    "source_label": "U.S. House of Representatives History \u2013 Temporary Capitals",
-    "source_url": "https://history.house.gov/Institution/Origins-Development/Temporary-Capitals/"
+    "source_label": "Office of the Historian – Temporary Capitals",
+    "source_url": "https://history.state.gov/departmenthistory/buildings/section6"
   },
   {
     "question": "What sweet food was discovered in King Tutankhamun's tomb and still found to be edible thousands of years later?",
@@ -35,7 +35,280 @@
     ],
     "correct_answer": "Honey",
     "context": "Archaeologists have found pots of honey in ancient Egyptian tombs. Honey's low moisture and acidic chemistry make it naturally resistant to spoilage under sealed conditions.",
-    "source_label": "Smithsonian Magazine \u2013 Why Honey Lasts",
+    "source_label": "Smithsonian Magazine – Why Honey Lasts",
     "source_url": "https://www.smithsonianmag.com/smart-news/why-honey-never-goes-bad-12120386/"
+  },
+  {
+    "question": "Which future Roman ruler was once kidnapped by pirates and, after being freed, came back to capture and punish them?",
+    "options": [
+      "Augustus",
+      "Julius Caesar",
+      "Nero",
+      "Hadrian"
+    ],
+    "correct_answer": "Julius Caesar",
+    "context": "As a young man, Julius Caesar was seized by pirates in the eastern Mediterranean. After his ransom was paid, he raised a force, captured the pirates, and had them executed.",
+    "source_label": "Encyclopaedia Britannica – Julius Caesar",
+    "source_url": "https://www.britannica.com/biography/Julius-Caesar-Roman-ruler"
+  },
+  {
+    "question": "In 1518, the city of Strasbourg reportedly experienced a bizarre outbreak in which people did what for days on end?",
+    "options": [
+      "Sang in public squares",
+      "Marched backward through the streets",
+      "Danced uncontrollably",
+      "Refused to speak"
+    ],
+    "correct_answer": "Danced uncontrollably",
+    "context": "The so-called Dancing Plague of 1518 involved dozens, and eventually many more, people who danced for days. Historians still debate what caused the episode.",
+    "source_label": "History – What Was the Dancing Plague of 1518?",
+    "source_url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518"
+  },
+  {
+    "question": "Which U.S. president is traditionally said to have kept an alligator at the White House?",
+    "options": [
+      "Thomas Jefferson",
+      "John Quincy Adams",
+      "Ulysses S. Grant",
+      "Calvin Coolidge"
+    ],
+    "correct_answer": "John Quincy Adams",
+    "context": "A long-running White House story says John Quincy Adams kept an alligator at the Executive Mansion after receiving it as a gift. The tale is widely repeated in presidential lore.",
+    "source_label": "White House Historical Association – Presidential Pets",
+    "source_url": "https://www.whitehousehistory.org/galleries/gingerbread-at-the-white-house"
+  },
+  {
+    "question": "Which famously disastrous Swedish warship sank on its maiden voyage in 1628 after sailing less than a mile?",
+    "options": [
+      "Vasa",
+      "Victory",
+      "Mary Rose",
+      "Bismarck"
+    ],
+    "correct_answer": "Vasa",
+    "context": "The Vasa was top-heavy and unstable, likely due to design flaws and heavy armament. It sank in Stockholm Harbor shortly after setting sail and was later recovered in the 20th century.",
+    "source_label": "Vasa Museum – The Vasa Ship",
+    "source_url": "https://www.vasamuseet.se/en"
+  },
+  {
+    "question": "Which ancient Greek philosopher is said to have lived in a large ceramic jar or tub and told Alexander the Great to stop blocking his sunlight?",
+    "options": [
+      "Plato",
+      "Aristotle",
+      "Diogenes",
+      "Epicurus"
+    ],
+    "correct_answer": "Diogenes",
+    "context": "Diogenes the Cynic became famous for rejecting luxury and social convention. Ancient sources describe his blunt response to Alexander the Great as a perfect example of his style.",
+    "source_label": "Stanford Encyclopedia of Philosophy – Cynics",
+    "source_url": "https://plato.stanford.edu/entries/cynics/"
+  },
+  {
+    "question": "Which animal was once put on trial and executed in medieval Europe for killing a child?",
+    "options": [
+      "A pig",
+      "A goat",
+      "A dog",
+      "A horse"
+    ],
+    "correct_answer": "A pig",
+    "context": "Animal trials occurred in parts of medieval and early modern Europe. One famous case involved a pig tried and executed after a fatal attack on a child.",
+    "source_label": "Library of Congress – Animals on Trial",
+    "source_url": "https://blogs.loc.gov/law/2016/02/animals-on-trial/"
+  },
+  {
+    "question": "What everyday caffeinated habit did Balzac reportedly pursue with such intensity that he became legendary for it?",
+    "options": [
+      "Drinking vast amounts of coffee",
+      "Chewing tea leaves",
+      "Snorting cocoa powder",
+      "Eating raw coffee beans only"
+    ],
+    "correct_answer": "Drinking vast amounts of coffee",
+    "context": "French writer Honoré de Balzac was known for consuming extraordinary quantities of coffee while writing. His devotion to caffeine has become almost as famous as some of his novels.",
+    "source_label": "Encyclopaedia Britannica – Honoré de Balzac",
+    "source_url": "https://www.britannica.com/biography/Honore-de-Balzac"
+  },
+  {
+    "question": "Which ancient ruler was rumored to have planned to appoint his horse to high office, helping cement his reputation for outrageous excess?",
+    "options": [
+      "Nero",
+      "Caligula",
+      "Commodus",
+      "Tiberius"
+    ],
+    "correct_answer": "Caligula",
+    "context": "Roman sources claim Caligula lavished honors on his horse Incitatus and may have planned to make it consul. Even if exaggerated, the story became one of the most famous tales about his reign.",
+    "source_label": "Encyclopaedia Britannica – Caligula",
+    "source_url": "https://www.britannica.com/biography/Caligula-Roman-emperor"
+  },
+  {
+    "question": "Which city was accidentally hit with a deadly flood of molasses in 1919?",
+    "options": [
+      "New Orleans",
+      "Boston",
+      "Liverpool",
+      "Charleston"
+    ],
+    "correct_answer": "Boston",
+    "context": "When a huge storage tank burst in Boston's North End, a wave of molasses rushed through the streets. The Great Molasses Flood caused destruction, injuries, and deaths.",
+    "source_label": "City of Boston – Great Molasses Flood",
+    "source_url": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+  },
+  {
+    "question": "Which Renaissance artist was notorious for brawling, carrying weapons, and living like he expected every day to end in a duel?",
+    "options": [
+      "Raphael",
+      "Caravaggio",
+      "Botticelli",
+      "Titian"
+    ],
+    "correct_answer": "Caravaggio",
+    "context": "Caravaggio was brilliant, revolutionary, and often in trouble with the law. His life included fights, arrests, and a homicide that forced him to flee Rome.",
+    "source_label": "The National Gallery – Caravaggio",
+    "source_url": "https://www.nationalgallery.org.uk/artists/caravaggio"
+  },
+  {
+    "question": "Which explorer is credited with giving the Amazon River its name after reporting battles with women he likened to the Amazons of Greek myth?",
+    "options": [
+      "Amerigo Vespucci",
+      "Francisco de Orellana",
+      "Vasco Núñez de Balboa",
+      "Ferdinand Magellan"
+    ],
+    "correct_answer": "Francisco de Orellana",
+    "context": "Francisco de Orellana led the first known European journey down the Amazon. According to later accounts, he gave the river its name after describing battles with female warriors who reminded him of the Amazons of Greek legend.",
+    "source_label": "Encyclopaedia Britannica – Francisco de Orellana",
+    "source_url": "https://www.britannica.com/biography/Francisco-de-Orellana"
+  },
+  {
+    "question": "Which English king was killed at the Battle of Hastings in 1066 and is traditionally said to have been struck in the eye?",
+    "options": [
+      "Harold Godwinson",
+      "Edward the Confessor",
+      "William Rufus",
+      "Canute"
+    ],
+    "correct_answer": "Harold Godwinson",
+    "context": "Harold II was killed at Hastings as William of Normandy conquered England. The Bayeux Tapestry is often interpreted as showing Harold with an arrow in or near his eye, though the exact detail is debated.",
+    "source_label": "British Library – Battle of Hastings",
+    "source_url": "https://www.bl.uk/battle-of-hastings"
+  },
+  {
+    "question": "Which famous inventor became known for dramatic public demonstrations involving high-voltage coils and spectacular electrical effects?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Guglielmo Marconi",
+      "Samuel Morse"
+    ],
+    "correct_answer": "Nikola Tesla",
+    "context": "Nikola Tesla understood spectacle as well as science. His public demonstrations of high-voltage electricity helped turn him into one of history's most mythic inventors.",
+    "source_label": "Encyclopaedia Britannica – Nikola Tesla",
+    "source_url": "https://www.britannica.com/biography/Nikola-Tesla"
+  },
+  {
+    "question": "Which Byzantine emperor became famous in part because his wife Theodora had once performed on stage before rising to imperial power?",
+    "options": [
+      "Justinian I",
+      "Basil II",
+      "Heraclius",
+      "Alexios I"
+    ],
+    "correct_answer": "Justinian I",
+    "context": "Theodora's rise from entertainer to empress was extraordinary in Byzantine society. She became one of the most influential women of the empire during Justinian's reign.",
+    "source_label": "Encyclopaedia Britannica – Theodora",
+    "source_url": "https://www.britannica.com/biography/Theodora-Byzantine-empress"
+  },
+  {
+    "question": "Which U.S. president delivered the longest inaugural address in history and then died about a month later?",
+    "options": [
+      "William Henry Harrison",
+      "Zachary Taylor",
+      "James Garfield",
+      "Warren G. Harding"
+    ],
+    "correct_answer": "William Henry Harrison",
+    "context": "William Henry Harrison gave an exceptionally long inaugural address and died only 31 days into his presidency, the shortest presidency in U.S. history.",
+    "source_label": "The White House – William Henry Harrison",
+    "source_url": "https://www.whitehouse.gov/about-the-white-house/presidents/william-henry-harrison/"
+  },
+  {
+    "question": "Which ancient city was so thoroughly buried by a volcanic eruption that it effectively turned into a time capsule?",
+    "options": [
+      "Athens",
+      "Carthage",
+      "Pompeii",
+      "Alexandria"
+    ],
+    "correct_answer": "Pompeii",
+    "context": "When Mount Vesuvius erupted in AD 79, Pompeii was buried under ash and debris. The city later provided archaeologists with an unusually vivid snapshot of Roman life.",
+    "source_label": "UNESCO World Heritage Centre – Pompeii",
+    "source_url": "https://whc.unesco.org/en/list/829/"
+  },
+  {
+    "question": "Which ruler of Russia is famous for imposing a beard tax as part of a modernization campaign?",
+    "options": [
+      "Ivan the Terrible",
+      "Catherine the Great",
+      "Peter the Great",
+      "Nicholas I"
+    ],
+    "correct_answer": "Peter the Great",
+    "context": "Peter the Great pushed Russia toward Western European styles and customs. One of his more memorable policies taxed men who wanted to keep traditional beards.",
+    "source_label": "Encyclopaedia Britannica – Peter the Great",
+    "source_url": "https://www.britannica.com/biography/Peter-the-Great"
+  },
+  {
+    "question": "Which 19th-century U.S. candidate effectively ran a presidential campaign from his front porch, turning his house into a political stage?",
+    "options": [
+      "Abraham Lincoln",
+      "James A. Garfield",
+      "William McKinley",
+      "Grover Cleveland"
+    ],
+    "correct_answer": "William McKinley",
+    "context": "In 1896, William McKinley conducted a famous 'front porch campaign' from his home in Canton, Ohio. Visitors came to him, and carefully staged appearances became a political strategy.",
+    "source_label": "Encyclopaedia Britannica – William McKinley",
+    "source_url": "https://www.britannica.com/biography/William-McKinley"
+  },
+  {
+    "question": "Which ancient wonder was said to have been destroyed by a man allegedly seeking fame by committing arson?",
+    "options": [
+      "The Lighthouse of Alexandria",
+      "The Hanging Gardens of Babylon",
+      "The Temple of Artemis",
+      "The Colossus of Rhodes"
+    ],
+    "correct_answer": "The Temple of Artemis",
+    "context": "According to ancient accounts, a man named Herostratus burned the Temple of Artemis at Ephesus in 356 BC in pursuit of notoriety. His name became linked to fame sought through destruction.",
+    "source_label": "Encyclopaedia Britannica – Temple of Artemis",
+    "source_url": "https://www.britannica.com/topic/Temple-of-Artemis-Greek-temple-Ephesus-Turkey"
+  },
+  {
+    "question": "According to later legend, which medieval conqueror was buried in a location so secret that those involved in the burial were killed to conceal it?",
+    "options": [
+      "Attila the Hun",
+      "Genghis Khan",
+      "Tamerlane",
+      "Saladin"
+    ],
+    "correct_answer": "Genghis Khan",
+    "context": "The exact burial place of Genghis Khan remains unknown. Later legends claim extraordinary measures were taken to keep the location secret, which has only deepened the mystery.",
+    "source_label": "National Geographic – Genghis Khan's Burial Place",
+    "source_url": "https://www.nationalgeographic.com/history/article/genghis-khan-tomb-location"
+  },
+  {
+    "question": "Which French queen is widely associated with the quote 'Let them eat cake,' even though historians doubt she ever said it?",
+    "options": [
+      "Catherine de' Medici",
+      "Marie Antoinette",
+      "Eleanor of Aquitaine",
+      "Josephine Bonaparte"
+    ],
+    "correct_answer": "Marie Antoinette",
+    "context": "The phrase has long been attached to Marie Antoinette as a symbol of aristocratic cluelessness, but historians have found no solid evidence that she actually said it.",
+    "source_label": "Encyclopaedia Britannica – Marie Antoinette",
+    "source_url": "https://www.britannica.com/biography/Marie-Antoinette-queen-of-France"
   }
 ]
